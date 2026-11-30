@@ -10,7 +10,7 @@ Je m'intéresse à ce qui se passe entre le métier et la technique : cadrer un 
 | Projet | En bref |
 |---|---|
 | [Chef de poche](https://github.com/respectmmo-oss/chef-de-poche2) | Assistant cuisine (PWA) : courses à budget fixe, suivi du stock, scan de tickets, mode vocal, comparaison de prix. Construit avec Claude et l'API Gemini. [Démo](https://respectmmo-oss.github.io/chef-de-poche2/) |
-| Radar Stage | Outil d'automatisation de ma recherche de stage : centralisation des offres, analyse et notation par IA, CV et lettres adaptés, suivi des candidatures, validation humaine avant chaque envoi. |
+| [Radar Stage](https://github.com/respectmmo-oss/radar-stage) | Outil d'automatisation de ma recherche de stage : centralisation des offres, analyse et notation par IA, CV et lettres adaptés, suivi des candidatures, validation humaine avant chaque envoi. |
 | [Libft](https://github.com/respectmmo-oss/LIBFT) | Premier projet de l'École 42 : ma propre bibliothèque C (fonctions de la libc, chaînes, mémoire, listes chaînées). |
 
 ## Expérience
