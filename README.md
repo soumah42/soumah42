@@ -1,4 +1,4 @@
-# Big_Ous
+# Ous
 
 Étudiant en **Master 2 Management Stratégique et Changement** (Université Paris-Saclay) et au **cursus de l'École 42 Paris**.
 Je m'intéresse à ce qui se passe entre le métier et la technique : cadrer un besoin, construire un outil simple, mesurer ce qu'il change.
