@@ -11,6 +11,7 @@ Je m'intéresse à ce qui se passe entre le métier et la technique : cadrer un 
 |---|---|
 | [Chef de poche](https://github.com/soumah42/chef-de-poche2) | Assistant cuisine (PWA) : courses à budget fixe, suivi du stock, scan de tickets, mode vocal, comparaison de prix. Construit avec Claude et l'API Gemini. [Démo](https://soumah42.github.io/chef-de-poche2/) |
 | [Radar Stage](https://github.com/soumah42/radar-stage) | Outil d'automatisation de ma recherche de stage : centralisation des offres, analyse et notation par IA, CV et lettres adaptés, suivi des candidatures, validation humaine avant chaque envoi. |
+[Crypto Backtester](https://github.com/soumah42/crypto-backtester) | Script Python de backtesting d'une stratégie de croisement de moyennes mobiles simples (SMA 20/50) sur données historiques (`ETH-USD`) avec simulation de rendement vs *Buy & Hold* et visualisation graphique (`yfinance`, `pandas`, `matplotlib`). |
 | [Libft](https://github.com/soumah42/LIBFT) | Premier projet de l'École 42 : ma propre bibliothèque C (fonctions de la libc, chaînes, mémoire, listes chaînées). |
 
 ## Expérience
